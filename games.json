@@ -1,0 +1,112 @@
+[
+  {
+    "drive_folder": "game-01-jelly-jam",
+    "slug": "jelly-jam",
+    "title": "Jelly Jam",
+    "description": "Drop bouncing pastel jellies from the moving rail and merge matching pairs into bigger, higher-scoring combos in 60-second daily rounds.",
+    "category": "Merge",
+    "controls": "Tap or click to drop (Space on keyboard)",
+    "accent": "#f472b6",
+    "path": "games/jelly-jam/",
+    "preview": "games/jelly-jam/preview.jpg"
+  },
+  {
+    "drive_folder": "game-02-tower-tap",
+    "slug": "tower-tap",
+    "title": "Tower Tap",
+    "description": "Time every drop to align moving blocks over the tower. Overhangs slice off cleanly, misses cost precious time, and exact hits earn bonus points.",
+    "category": "Stack",
+    "controls": "Tap or click to drop (Space on keyboard)",
+    "accent": "#38bdf8",
+    "path": "games/tower-tap/",
+    "preview": "games/tower-tap/preview.jpg"
+  },
+  {
+    "drive_folder": "game-03-neon-dodge",
+    "slug": "neon-dodge",
+    "title": "Neon Dodge",
+    "description": "Slide left and right down a glowing lane to dodge falling crimson orbs. Every orb cleared scores points; hits cost 5 seconds.",
+    "category": "Arcade",
+    "controls": "Tap left/right half of board or Arrow Left/Right",
+    "accent": "#4ade80",
+    "path": "games/neon-dodge/",
+    "preview": "games/neon-dodge/preview.jpg"
+  },
+  {
+    "drive_folder": "game-04-perfect-pulse",
+    "slug": "perfect-pulse",
+    "title": "Perfect Pulse",
+    "description": "Lock in on the moving bar and strike inside the emerald center zone for Perfect +30 hits. Tapping outside costs 2 seconds.",
+    "category": "Timing",
+    "controls": "Tap, click, or press Space on the beat",
+    "accent": "#facc15",
+    "path": "games/perfect-pulse/",
+    "preview": "games/perfect-pulse/preview.jpg"
+  },
+  {
+    "drive_folder": "game-05-color-clue",
+    "slug": "color-clue",
+    "title": "Color Clue",
+    "description": "Scan the 4x4 tile grid and tap every circle matching the rotating target color swatch and label before time runs out.",
+    "category": "Puzzle",
+    "controls": "Tap or click tiles matching the shown color",
+    "accent": "#38bdf8",
+    "path": "games/color-clue/",
+    "preview": "games/color-clue/preview.jpg"
+  },
+  {
+    "drive_folder": "game-06-draw-dash",
+    "slug": "draw-dash",
+    "title": "Draw Dash",
+    "description": "Trace a glowing stroke through every wave node to clear the pattern and climb levels in rapid 60-second rounds.",
+    "category": "Drawing",
+    "controls": "Click and drag (or swipe) over all glowing dots",
+    "accent": "#facc15",
+    "path": "games/draw-dash/",
+    "preview": "games/draw-dash/preview.jpg"
+  },
+  {
+    "drive_folder": "game-07-snack-snake",
+    "slug": "snack-snake",
+    "title": "Snack Snake",
+    "description": "Guide your emerald snake across the grid to gobble red snacks and grow longer without hitting the walls or yourself.",
+    "category": "Classic",
+    "controls": "Swipe on board or use Arrow / WASD keys",
+    "accent": "#4ade80",
+    "path": "games/snack-snake/",
+    "preview": "games/snack-snake/preview.jpg"
+  },
+  {
+    "drive_folder": "game-08-upgrade-arena",
+    "slug": "upgrade-arena",
+    "title": "Upgrade Arena",
+    "description": "Pop numbered arena orbs before the swarm overwhelms you. Every 50 points boosts your tap power to clear tougher waves.",
+    "category": "Survival",
+    "controls": "Tap or click blobs to deal damage",
+    "accent": "#2dd4bf",
+    "path": "games/upgrade-arena/",
+    "preview": "games/upgrade-arena/preview.jpg"
+  },
+  {
+    "drive_folder": "game-09-rhythm-rain",
+    "slug": "rhythm-rain",
+    "title": "Rhythm Rain",
+    "description": "Watch falling sky-blue note droplets and tap right as they cross the golden beat line for Perfect bursts and clean combos.",
+    "category": "Rhythm",
+    "controls": "Tap, click, or press Space as notes cross the line",
+    "accent": "#38bdf8",
+    "path": "games/rhythm-rain/",
+    "preview": "games/rhythm-rain/preview.jpg"
+  },
+  {
+    "drive_folder": "game-10-word-pop",
+    "slug": "word-pop",
+    "title": "Word Pop",
+    "description": "Find and pop non-overlapping letter bubbles in exact sequence to spell each daily word and chain bonuses before the timer hits zero.",
+    "category": "Word",
+    "controls": "Tap or click the next letter bubble in order",
+    "accent": "#f472b6",
+    "path": "games/word-pop/",
+    "preview": "games/word-pop/preview.jpg"
+  }
+]

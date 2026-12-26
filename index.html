@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>My Games — Instant Browser Arcade</title>
+  <meta name="description" content="Play 10 original, fast, ad-free HTML5 arcade games directly in your browser on phone or desktop. Daily challenges, saved best scores, instant restart.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%230b1224'/%3E%3Crect x='14' y='20' width='36' height='24' rx='12' fill='%23facc15'/%3E%3Ccircle cx='25' cy='32' r='4' fill='%230b1224'/%3E%3Ccircle cx='39' cy='29' r='2.5' fill='%230b1224'/%3E%3Ccircle cx='42' cy='35' r='2.5' fill='%230b1224'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-glow" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand-block">
+        <a class="brand" href="./">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>My Games</span>
+        </a>
+        <p class="subtitle">Original 60-second browser games &middot; Zero ads &middot; Zero tracking</p>
+      </div>
+      <div class="header-meta">
+        <span class="meta-chip" id="game-count">10 Games</span>
+        <span class="meta-chip" id="daily-chip">Daily seed</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" aria-label="Arcade overview">
+      <div class="hero-copy">
+        <h1>Pick a game. Beat today&rsquo;s seed.</h1>
+        <p>Every game runs offline right in your browser with saved local best scores, sound effects, instant restart, and phone-ready controls.</p>
+      </div>
+      <div class="toolbar">
+        <label class="search-wrap" for="search-input">
+          <span class="sr-only">Search games</span>
+          <input id="search-input" type="search" placeholder="Search games..." autocomplete="off">
+        </label>
+        <div class="filters" id="category-filters" role="group" aria-label="Filter by category"></div>
+      </div>
+    </section>
+
+    <section id="games-grid" class="grid" aria-label="Games catalog"></section>
+    <p id="empty-state" class="empty-state" hidden>No games match your filter. Try clearing the search.</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>Published automatically to GitHub Pages</span>
+      <span class="footer-links">
+        <a href="published.md">published.md</a>
+        <a href="rejected.md">rejected.md</a>
+      </span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
